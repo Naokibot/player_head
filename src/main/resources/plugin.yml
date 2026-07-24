@@ -1,0 +1,17 @@
+name: PlayerHeadsLite
+version: 1.0.0
+main: com.sagakenichi.playerheadslite.PlayerHeadsLitePlugin
+api-version: '1.21.1'
+author: sagakenichi
+description: Lightweight player head command and PvP/PvE death head drop plugin for Spigot 1.21.1.
+
+commands:
+  phead:
+    description: Gives you a player head using the specified player's skin.
+    usage: /phead <player>
+    permission: playerheads.use
+
+permissions:
+  playerheads.use:
+    description: Allows use of /phead.
+    default: op
